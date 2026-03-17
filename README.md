@@ -5,7 +5,7 @@
 ## 🚀 Features
 - **Streak Tracking:** Displays your current daily contribution streak in real-time.
 - **Conversational AI:** A results-focused persona that provides ideas, motivation, and firm reminders.
-- **Idea Generator:** Stuck? Ask for ideas and get 5 specific tasks completable in under 30 minutes.
+- **Idea Generator:** Stuck? Ask for ideas and get 5 specific tasks that can be completed in under 30 minutes.
 - **Premium UI:** Glassmorphic floating dashboard with GitHub-green lighting.
 
 ## 🛠️ How to Use
